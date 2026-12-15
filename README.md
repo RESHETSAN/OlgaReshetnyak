@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+
 <html lang="ru">
   <head>
     <meta charset="UTF-8" />
@@ -115,7 +115,7 @@
     </main>
 
     <footer>
-      &copy; 2024 [Твое Имя]. Все права защищены.
+      &copy; 2024  Все права защищены.
     </footer>
   </body>
 </html>
